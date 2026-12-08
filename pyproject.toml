@@ -8,6 +8,7 @@ dependencies = [
     "geopandas>=1.2.0",
     "ipywidgets>=8.1.9",
     "matplotlib>=3.11.2",
+    "meadow",
     "pygbif>=0.7.0",
     "rasterio>=1.5.2",
     "rioxarray>=0.23.0",
@@ -20,3 +21,6 @@ dependencies = [
 dev = [
     "ipykernel>=7.4.0",
 ]
+
+[tool.uv.sources]
+meadow = { git = "https://github.com/isaacovercast/meadow.git" }
